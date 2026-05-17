@@ -1,0 +1,25 @@
+{
+  "name": "ai-virtual-album",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/mobile-app",
+    "apps/web-app",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:mobile": "npm run start --workspace=mobile-app",
+    "dev:web": "npm run dev --workspace=web-app",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "sb:start": "powershell -ExecutionPolicy Bypass -File scripts/supabase-local.ps1 -Action start",
+    "sb:stop": "powershell -ExecutionPolicy Bypass -File scripts/supabase-local.ps1 -Action stop",
+    "sb:status": "powershell -ExecutionPolicy Bypass -File scripts/supabase-local.ps1 -Action status",
+    "sb:db:reset": "powershell -ExecutionPolicy Bypass -File scripts/supabase-local.ps1 -Action db-reset",
+    "sb:functions:serve": "powershell -ExecutionPolicy Bypass -File scripts/supabase-local.ps1 -Action functions-serve",
+    "sb:functions:deploy": "powershell -ExecutionPolicy Bypass -File scripts/supabase-local.ps1 -Action functions-deploy"
+  },
+  "devDependencies": {
+    "supabase": "^2.98.2"
+  }
+}

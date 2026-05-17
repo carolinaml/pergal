@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "AI Virtual Album",
+    "slug": "ai-virtual-album",
+    "scheme": "aivirtualalbum",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android", "web"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.aivirtualalbum"
+    },
+    "android": {
+      "package": "com.example.aivirtualalbum"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
